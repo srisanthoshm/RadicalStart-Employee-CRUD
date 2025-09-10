@@ -17,9 +17,8 @@ function App() {
   const [loaded, setLoaded] = useState(false);
 
   useEffect(() => {
-    dispatch(fetchEmp()); // fetch employees on app start
-    setLoaded(true);      // mark as loaded
-  }, [dispatch]);
+    dispatch(fetchEmp()); 
+    setLoaded(true); 
 
   if (!loaded) {
     return <div>Loading...</div>;
